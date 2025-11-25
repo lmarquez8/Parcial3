@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Datos de la Empresa"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:gravity="center"/>
+
+        <!-- Información general -->
+        <TextView
+            android:id="@+id/txtInfoGeneral"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FastFood es un establecimiento dedicado a la venta de comida rápida de alta calidad, ofreciendo un servicio amable, rápido y eficiente. Nuestra prioridad es la satisfacción del cliente."
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Número de teléfono -->
+        <TextView
+            android:id="@+id/txtTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Teléfono: +57 300 456 7890"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Dirección -->
+        <TextView
+            android:id="@+id/txtDireccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dirección: Calle 45 #12-67, Bogotá, Colombia"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Correo electrónico -->
+        <TextView
+            android:id="@+id/txtCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Correo: contacto@fastfood.com"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Redes sociales -->
+        <TextView
+            android:id="@+id/txtRedes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Redes Sociales:\n\n• Facebook: FastFoodOficial\n• Instagram: @FastFood_Co\n• Twitter: @FastFoodRapid\n• TikTok: @FastFoodViral"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+        <Button
+            android:id="@+id/btnVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver video de la empresa"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+
+        <!-- Botón -->
+        <Button
+            android:id="@+id/btnIrMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ir al menú principal"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

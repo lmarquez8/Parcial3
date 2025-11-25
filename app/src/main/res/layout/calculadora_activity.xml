@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloCalc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculadora de precios"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/edtPrecio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio del producto"
+            android:inputType="numberDecimal"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtCantidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cantidad"
+            android:inputType="number"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:id="@+id/edtDescuento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descuento (%)"
+            android:inputType="number"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp"/>
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular total"
+            android:textSize="20sp"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: $0.00"
+            android:textSize="22sp"
+            android:padding="14dp"
+            android:textStyle="bold"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver al menú principal"
+            android:padding="14dp"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+</ScrollView>

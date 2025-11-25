@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ofertas de Productos"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:padding="16dp" />
+
+        <!-- Producto 1: Hotdog -->
+        <ImageView
+            android:id="@+id/imgHotdog"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/hotdog"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hotdog - $14.000"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- Producto 2: Pizza -->
+        <ImageView
+            android:id="@+id/imgPizza"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/pizza"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pizza de pepperoni - $17.000"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- Producto 3: Hamburguesa -->
+        <ImageView
+            android:id="@+id/imgHamburguesa"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/amburguesa"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hamburguesa doble - $20.000"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- Producto 4: Papas Fritas -->
+        <ImageView
+            android:id="@+id/imgPapas"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/papasfritas"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Papas fritas - $15.000"
+            android:textSize="20sp"
+            android:padding="10dp" />
+
+        <!-- Botón -->
+        <Button
+            android:id="@+id/btnIrMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Volver al menú principal"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

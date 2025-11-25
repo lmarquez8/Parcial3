@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Información de la Empresa"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:gravity="center"/>
+
+        <!-- ¿Quiénes somos? -->
+        <TextView
+            android:id="@+id/txtQuienesSomos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="¿Quiénes somos?\n\nSomos FastFood, un puesto de comida rápida dedicado a ofrecer productos deliciosos, frescos y de alta calidad. Nos enfocamos en un servicio rápido, amable y limpio, garantizando que cada cliente tenga una experiencia agradable y satisfactoria."
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Misión -->
+        <TextView
+            android:id="@+id/txtMision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Misión\n\nBrindar a nuestros clientes comida rápida de excelente calidad, preparada con los mejores ingredientes y servida con rapidez y amabilidad, garantizando una experiencia única y accesible para toda la comunidad."
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Visión -->
+        <TextView
+            android:id="@+id/txtVision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visión\n\nConvertirnos en el puesto de comida rápida más reconocido de la ciudad, destacándonos por nuestra calidad, innovación y compromiso con la satisfacción del cliente."
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Actividad de la empresa -->
+        <TextView
+            android:id="@+id/txtActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actividad\n\nNos dedicamos a la preparación y venta de comidas rápidas como hamburguesas, perros, papas fritas y bebidas, manteniendo siempre altos estándares de higiene, calidad y servicio."
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Botón -->
+        <Button
+            android:id="@+id/btnIrMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ir al menú principal"
+            android:padding="12dp"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
